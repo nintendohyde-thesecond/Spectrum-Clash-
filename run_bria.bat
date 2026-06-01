@@ -1,0 +1,1 @@
+curl -s -k -X POST "https://engine.prod.bria-api.com/v2/image/generate" -H "api_token: 7ac0327faec4498e93b91e756c8b7a71" -H "Content-Type: application/json" -H "User-Agent: BriaSkills/1.3.0" --data-binary "@bria_body.json" --max-time 120 -o bria_result.json

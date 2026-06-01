@@ -1,0 +1,23 @@
+This file contains the complete KNIGHT_ANIMATIONS object ready to be added to animation_system.js
+
+Instructions:
+1. Copy the content from knight_animations_part1.js, part2.js, part3.js
+2. Add the remaining animations below
+3. Combine into single KNIGHT_ANIMATIONS object
+4. Add to animation_system.js after HERO_ANIMATIONS
+5. Update exports to include KNIGHT_ANIMATIONS
+
+Remaining animations to build:
+- jumpForward (22 frames)
+- jumpBackward (24 frames)  
+- landingLight (14 frames)
+- landingHeavy (18 frames)
+- dashForward (16 frames)
+- dashBackward (14 frames)
+- airDash (18 frames)
+- plasmaBlast (50 frames)
+- neuralLinkPunch (24 frames)
+
+Total: 200 frames across 9 animations
+
+See KNIGHT_INTEGRATION_GUIDE.md for full integration steps.

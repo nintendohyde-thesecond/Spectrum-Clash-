@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectrum Clash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="startScreen" class="start-screen">
+    <div class="start-card">
+          <div id="titleView" class="menu-view title-view">
+            <div class="splash-poster">
+              <div class="splash-splatter"></div>
+              <div class="splash-bolt bolt-yellow"></div>
+              <div class="splash-bolt bolt-blue"></div>
+              <div class="splash-bolt bolt-cyan"></div>
+
+              <div class="splash-fighter red">
+                <svg class="stick-svg" viewBox="0 0 120 140" aria-hidden="true">
+                  <path class="stick-core" d="M63 48 C58 62 52 75 44 90" />
+                  <path class="stick-limb" d="M58 59 L41 44 L21 26 M64 61 L89 60 L108 72 M44 90 L21 110 M45 91 L76 120" />
+                  <circle class="stick-head" cx="66" cy="28" r="15" />
+                  <path class="stick-eye" d="M60 26 L67 30 L60 34 Z M70 26 L77 30 L70 34 Z" />
+                  <circle class="stick-fist" cx="18" cy="25" r="9" />
+                  <circle class="stick-fist" cx="103" cy="72" r="9" />
+                  <ellipse class="stick-foot" cx="22" cy="125" rx="9" ry="5" />
+                  <ellipse class="stick-foot" cx="69" cy="123" rx="9" ry="5" />
+                </svg>
+              </div>
+              <div class="splash-fighter orange">
+                <svg class="stick-svg" viewBox="0 0 120 140" aria-hidden="true">
+                  <path class="stick-core" d="M58 51 C50 64 44 76 38 88" />
+                  <path class="stick-limb" d="M52 61 L31 75 L16 96 M60 61 L88 48 L106 38 M38 88 L16 104 M39 89 L70 108" />
+                  <circle class="stick-head" cx="64" cy="28" r="15" />
+                  <path class="stick-eye" d="M58 26 L65 30 L58 34 Z M68 26 L75 30 L68 34 Z" />
+                  <circle class="stick-fist" cx="12" cy="96" r="8" />
+                  <circle class="stick-fist" cx="101" cy="39" r="8" />
+                  <ellipse class="stick-foot" cx="16" cy="119" rx="10" ry="5" />
+                  <ellipse class="stick-foot" cx="66" cy="116" rx="10" ry="5" />
+                </svg>
+              </div>
+              <div class="splash-fighter green spear">
+                <svg class="stick-svg" viewBox="0 0 120 140" aria-hidden="true">
+                  <path class="stick-weapon" d="M16 118 L112 30" />
+                  <path class="stick-blade" d="M112 30 L96 36 L103 45 Z" />
+                  <path class="stick-core" d="M61 50 C56 63 51 75 45 88" />
+                  <path class="stick-limb" d="M57 61 L36 78 M64 62 L90 50 M45 88 L22 107 M46 89 L80 104" />
+                  <circle class="stick-head" cx="66" cy="28" r="15" />
+                  <path class="stick-eye" d="M60 25 L67 30 L60 34 Z M70 25 L77 30 L70 34 Z" />
+                  <ellipse class="stick-foot" cx="25" cy="126" rx="10" ry="5" />
+                  <ellipse class="stick-foot" cx="78" cy="119" rx="10" ry="5" />
+                </svg>
+              </div>
+              <div class="splash-fighter purple star">
+                <svg class="stick-svg" viewBox="0 0 120 140" aria-hidden="true">
+                  <path class="stick-core" d="M61 49 C57 62 52 76 45 90" />
+                  <path class="stick-limb" d="M57 60 L35 54 L20 40 M64 61 L92 43 M45 90 L24 111 M46 91 L78 109" />
+                  <path class="stick-blade" d="M98 20 L103 33 L117 34 L106 43 L110 58 L98 50 L86 58 L90 43 L79 34 L93 33 Z" />
+                  <circle class="stick-head" cx="66" cy="28" r="15" />
+                  <path class="stick-eye" d="M60 25 L67 30 L60 34 Z M70 25 L77 30 L70 34 Z" />
+                  <circle class="stick-fist" cx="18" cy="42" r="8" />
+                  <ellipse class="stick-foot" cx="22" cy="126" rx="10" ry="5" />
+                  <ellipse class="stick-foot" cx="76" cy="121" rx="10" ry="5" />
+                </svg>
+              </div>
+              <div class="splash-fighter pink">
+                <svg class="stick-svg" viewBox="0 0 120 140" aria-hidden="true">
+                  <path class="stick-core" d="M60 50 C53 63 47 75 41 89" />
+                  <path class="stick-limb" d="M55 61 L28 61 L14 73 M63 62 L95 74 L110 91 M41 89 L19 108 M42 90 L75 107" />
+                  <circle class="stick-head" cx="67" cy="29" r="15" />
+                  <path class="stick-eye" d="M61 26 L68 30 L61 34 Z M71 26 L78 30 L71 34 Z" />
+                  <circle class="stick-fist" cx="13" cy="73" r="9" />
+                  <circle class="stick-fist" cx="110" cy="88" r="9" />
+                  <ellipse class="stick-foot" cx="18" cy="125" rx="10" ry="5" />
+                  <ellipse class="stick-foot" cx="73" cy="122" rx="10" ry="5" />
+                </svg>
+              </div>
+              <div class="splash-fighter blue spear">
+                <svg class="stick-svg" viewBox="0 0 120 140" aria-hidden="true">
+                  <path class="stick-weapon" d="M10 114 L110 68" />
+                  <path class="stick-blade" d="M110 68 L93 68 L99 81 Z" />
+                  <path class="stick-core" d="M61 50 C54 63 48 76 42 90" />
+                  <path class="stick-limb" d="M56 61 L31 79 M64 62 L93 72 M42 90 L18 109 M43 91 L76 107" />
+                  <circle class="stick-head" cx="67" cy="28" r="15" />
+                  <path class="stick-eye" d="M61 25 L68 30 L61 34 Z M71 25 L78 30 L71 34 Z" />
+                  <ellipse class="stick-foot" cx="17" cy="124" rx="10" ry="5" />
+                  <ellipse class="stick-foot" cx="72" cy="121" rx="10" ry="5" />
+                </svg>
+              </div>
+
+              <div class="splash-title-wrap">
+                <h1 class="title-line-1">Spectrum</h1>
+                <h1 class="title-line-2">Clash</h1>
+              </div>
+
+              <div class="spectrum-menu-stack" aria-label="Main menu">
+                <button id="startButton" class="start-button-new spectrum-menu-button spectrum-menu-start" type="button">
+                  <span class="spectrum-menu-icon">>>></span>
+                  <span class="spectrum-menu-label">START</span>
+                </button>
+                <button id="versusButton" class="spectrum-menu-button spectrum-menu-versus" type="button">
+                  <span class="spectrum-menu-icon">VS</span>
+                  <span class="spectrum-menu-label">VERSUS</span>
+                </button>
+                <button id="trainingButton" class="spectrum-menu-button spectrum-menu-training" type="button">
+                  <span class="spectrum-menu-icon">TR</span>
+                  <span class="spectrum-menu-label">TRAINING</span>
+                </button>
+                <button id="spectrumLabButton" class="spectrum-menu-button spectrum-menu-lab" type="button">
+                  <span class="spectrum-menu-icon">LAB</span>
+                  <span class="spectrum-menu-label">SPECTRUM LAB</span>
+                </button>
+                <button id="optionsMenuButton" class="spectrum-menu-button spectrum-menu-options" type="button">
+                  <span class="spectrum-menu-icon">SET</span>
+                  <span class="spectrum-menu-label">OPTIONS</span>
+                </button>
+                <button id="titleExitButton" class="spectrum-menu-button spectrum-menu-exit" type="button">
+                  <span class="spectrum-menu-icon">OUT</span>
+                  <span class="spectrum-menu-label">EXIT</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="mainMenuView" class="menu-view hidden">
+            <!-- full-width container with sidebar + hero panel -->
+            <div class="mm-layout">
+              <!-- LEFT SIDEBAR -->
+              <nav class="mm-sidebar">
+                <div class="mm-nav-item mm-nav-fight" id="playButton">
+                  <span class="mm-nav-icon">⚔</span>
+                  <span class="mm-nav-text">
+                    <span class="mm-nav-title">FIGHT</span>
+                    <span class="mm-nav-sub">Jump into battle</span>
+                  </span>
+                  <span class="mm-nav-arrow">›</span>
+                </div>
+                <div class="mm-nav-item" id="mapsButton">
+                  <span class="mm-nav-icon">🗺</span>
+                  <span class="mm-nav-text">
+                    <span class="mm-nav-title">MAPS</span>
+                    <span class="mm-nav-sub">Choose your arena</span>
+                  </span>
+                  <span class="mm-nav-arrow">›</span>
+                </div>
+                <div class="mm-nav-item" id="shopButton">
+                  <span class="mm-nav-icon">🛒</span>
+                  <span class="mm-nav-text">
+                    <span class="mm-nav-title">STORE</span>
+                    <span class="mm-nav-sub">Skins &amp; items</span>
+                  </span>
+                  <span class="mm-nav-arrow">›</span>
+                </div>
+                <div class="mm-nav-item" id="settingsButton">
+                  <span class="mm-nav-icon">⚙</span>
+                  <span class="mm-nav-text">
+                    <span class="mm-nav-title">SETTINGS</span>
+                    <span class="mm-nav-sub">Game &amp; audio</span>
+                  </span>
+                  <span class="mm-nav-arrow">›</span>
+                </div>
+                <div class="mm-nav-item mm-nav-exit" id="exitButton">
+                  <span class="mm-nav-icon">⏏</span>
+                  <span class="mm-nav-text">
+                    <span class="mm-nav-title">EXIT</span>
+                    <span class="mm-nav-sub">Quit game</span>
+                  </span>
+                  <span class="mm-nav-arrow">›</span>
+                </div>
+                <!-- Daily challenge card at bottom of sidebar -->
+                <div class="mm-daily">
+                  <div class="mm-daily-label">DAILY CHALLENGE</div>
+                  <div class="mm-daily-task">Win 3 matches</div>
+                  <div class="mm-daily-bar"><div class="mm-daily-fill" style="width:33%"></div></div>
+                  <div class="mm-daily-footer">
+                    <span class="mm-daily-progress">1 / 3</span>
+                    <span class="mm-daily-xp">⬡ XP 250</span>
+                  </div>
+                </div>
+              </nav>
+
+              <!-- CENTER HERO PANEL -->
+              <div class="mm-hero-panel">
+                <!-- Background energy effects -->
+                <div class="mm-hero-bg"></div>
+                <!-- Title text -->
+                <div class="mm-hero-title">
+                  <span class="mm-hero-t1">SPECTRUM</span>
+                  <span class="mm-hero-t2">CLASH</span>
+                </div>
+                <!-- Fighter art: LBH left, CK right -->
+                <div class="mm-fighters">
+                  <div class="mm-fighter mm-fighter-lbh">
+                    <canvas class="mm-fighter-canvas" id="mmHeroCanvas" width="220" height="380"></canvas>
+                  </div>
+                  <div class="mm-fighter mm-fighter-ck">
+                    <canvas class="mm-fighter-canvas" id="mmKnightCanvas" width="220" height="380"></canvas>
+                  </div>
+                </div>
+                <!-- Bottom quick-play cards -->
+                <div class="mm-modes">
+                  <button class="mm-mode-card mm-mode-active" id="playButton2" type="button">
+                    <span class="mm-mode-icon">👥</span>
+                    <span class="mm-mode-title">2 PLAYER</span>
+                    <span class="mm-mode-sub">Fight against a friend</span>
+                  </button>
+                  <button class="mm-mode-card" type="button">
+                    <span class="mm-mode-icon">🤖</span>
+                    <span class="mm-mode-title">AI FIGHT</span>
+                    <span class="mm-mode-sub">Battle against AI</span>
+                  </button>
+                  <button class="mm-mode-card" type="button">
+                    <span class="mm-mode-icon">🌐</span>
+                    <span class="mm-mode-title">MULTIPLAYER</span>
+                    <span class="mm-mode-sub">Fight players online</span>
+                  </button>
+                  <button class="mm-mode-card" type="button">
+                    <span class="mm-mode-icon">🏆</span>
+                    <span class="mm-mode-title">AI TOURNAMENT</span>
+                    <span class="mm-mode-sub">Compete in AI brackets</span>
+                  </button>
+                  <div class="mm-mode-card mm-news-card">
+                    <span class="mm-mode-label-news">NEWS</span>
+                    <span class="mm-mode-title">SEASON 4: CHROMA WARS</span>
+                    <span class="mm-mode-sub">New fighters, skins and rewards!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="mapsView" class="menu-view hidden">
+            <div class="submenu-layout">
+              <div class="submenu-topbar">
+                <button data-back="main" class="submenu-back-btn" type="button">‹ Back</button>
+                <h2 class="submenu-title">Select Map</h2>
+              </div>
+              <div class="maps-grid">
+              <button class="map-option" data-map="arena" type="button">
+                <span class="map-preview map-preview-arena"></span>
+                <span class="map-name">Midnight Coliseum</span>
+              </button>
+              <button class="map-option" data-map="neon" type="button">
+                <span class="map-preview map-preview-neon"></span>
+                <span class="map-name">Neon District</span>
+              </button>
+              <button class="map-option" data-map="sunset" type="button">
+                <span class="map-preview map-preview-sunset"></span>
+                <span class="map-name">Crimson Horizon</span>
+              </button>
+              <button class="map-option" data-map="ice" type="button">
+                <span class="map-preview map-preview-ice"></span>
+                <span class="map-name">Glacial Fortress</span>
+              </button>
+              <button class="map-option" data-map="volcano" type="button">
+                <span class="map-preview map-preview-volcano"></span>
+                <span class="map-name">Molten Core</span>
+              </button>
+              <button class="map-option" data-map="jungle" type="button">
+                <span class="map-preview map-preview-jungle"></span>
+                <span class="map-name">Temple of Vines</span>
+              </button>
+              <button class="map-option" data-map="sky" type="button">
+                <span class="map-preview map-preview-sky"></span>
+                <span class="map-name">Celestial Peaks</span>
+              </button>
+              <button class="map-option" data-map="desert" type="button">
+                <span class="map-preview map-preview-desert"></span>
+                <span class="map-name">Golden Dunes</span>
+              </button>
+              <button class="map-option" data-map="forest" type="button">
+                <span class="map-preview map-preview-forest"></span>
+                <span class="map-name">Whispering Grove</span>
+              </button>
+              <button class="map-option" data-map="thunder" type="button">
+                <span class="map-preview map-preview-thunder"></span>
+                <span class="map-name">Storm Valley</span>
+              </button>
+              <button class="map-option" data-map="alien" type="button">
+                <span class="map-preview map-preview-alien"></span>
+                <span class="map-name">Xenon Outpost</span>
+              </button>
+              <button class="map-option" data-map="inferno" type="button">
+                <span class="map-preview map-preview-inferno"></span>
+                <span class="map-name">Bridge of Embers</span>
+              </button>
+              <button class="map-option" data-map="crystal" type="button">
+                <span class="map-preview map-preview-crystal"></span>
+                <span class="map-name">Prism Caverns</span>
+              </button>
+              <button class="map-option" data-map="castle" type="button">
+                <span class="map-preview map-preview-castle"></span>
+                <span class="map-name">Sky Bastion</span>
+              </button>
+              <button class="map-option" data-map="ocean" type="button">
+                <span class="map-preview map-preview-ocean"></span>
+                <span class="map-name">Abyssal Shore</span>
+              </button>
+            </div>
+            </div>
+          </div>
+
+          <div id="shopView" class="menu-view hidden">
+            <div class="submenu-layout">
+              <div class="submenu-topbar">
+                <button data-back="main" class="submenu-back-btn" type="button">&#8249; Back</button>
+                <h2 class="submenu-title">Characters</h2>
+              </div>
+              <div class="shop-grid">
+                <div class="char-card" data-character="hero">
+                  <canvas class="char-card-canvas" id="shopCanvas_hero" width="120" height="150"></canvas>
+                  <div class="char-card-name" style="color:#42ddff">Light Blue Hero</div>
+                  <div class="char-card-stars" aria-label="4 stars">
+                    <span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star">&#9733;</span>
+                  </div>
+                  <button class="char-card-select-btn" type="button">Select</button>
+                </div>
+                <div class="char-card" data-character="knight">
+                  <canvas class="char-card-canvas" id="shopCanvas_knight" width="120" height="150"></canvas>
+                  <div class="char-card-name" style="color:#ff4d6d">Crimson Knight</div>
+                  <div class="char-card-stars" aria-label="5 stars">
+                    <span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span>
+                  </div>
+                  <button class="char-card-select-btn" type="button">Select</button>
+                </div>
+                <div class="char-card" data-character="shadow">
+                  <canvas class="char-card-canvas" id="shopCanvas_shadow" width="120" height="150"></canvas>
+                  <div class="char-card-name" style="color:#b366ff">Shadow Brawler</div>
+                  <div class="char-card-stars" aria-label="4 stars">
+                    <span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star">&#9733;</span>
+                  </div>
+                  <button class="char-card-select-btn" type="button">Select</button>
+                </div>
+                <div class="char-card" data-character="redhoot">
+                  <canvas class="char-card-canvas" id="shopCanvas_redhoot" width="120" height="150"></canvas>
+                  <div class="char-card-name" style="color:#ff5500">Red Hot</div>
+                  <div class="char-card-stars" aria-label="4 stars">
+                    <span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star filled">&#9733;</span><span class="char-star">&#9733;</span>
+                  </div>
+                  <button class="char-card-select-btn" type="button">Select</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="characterSelectView" class="menu-view hidden">
+            <div class="submenu-layout">
+              <div class="submenu-topbar">
+                <button data-back="shop" class="submenu-back-btn" type="button">&#8249; Back</button>
+                <h2 class="submenu-title">Assign Character</h2>
+              </div>
+              <p class="menu-copy" id="characterSelectName">Choose which player uses this character</p>
+              <div style="display:flex;gap:20px;justify-content:center;margin-top:24px;">
+                <button id="selectP1" class="assign-btn assign-btn-p1" type="button">
+                  <span>Player 1</span>
+                  <span class="assign-btn-sub" id="p1CurrentChar">Hero</span>
+                </button>
+                <button id="selectP2" class="assign-btn assign-btn-p2" type="button">
+                  <span>Player 2</span>
+                  <span class="assign-btn-sub" id="p2CurrentChar">Knight</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="settingsView" class="menu-view hidden">
+            <div class="submenu-layout">
+              <div class="submenu-topbar">
+                <button data-back="main" class="submenu-back-btn" type="button">&#8249; Back</button>
+                <h2 class="submenu-title">Settings</h2>
+              </div>
+              <div class="settings-grid">
+                <div class="settings-group">
+                  <h3>Controls</h3>
+                  <p class="settings-note">Click a control, then press a new key.</p>
+                  <div class="control-list">
+                    <div class="control-row"><span class="control-label">Player 1 Left</span><button class="control-button" data-fighter="blue" data-control="left" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 1 Right</span><button class="control-button" data-fighter="blue" data-control="right" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 1 Jump</span><button class="control-button" data-fighter="blue" data-control="jump" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 1 Attack</span><button class="control-button" data-fighter="blue" data-control="attack" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 1 Dash</span><button class="control-button" data-fighter="blue" data-control="dash" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 2 Left</span><button class="control-button" data-fighter="red" data-control="left" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 2 Right</span><button class="control-button" data-fighter="red" data-control="right" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 2 Jump</span><button class="control-button" data-fighter="red" data-control="jump" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 2 Attack</span><button class="control-button" data-fighter="red" data-control="attack" type="button"></button></div>
+                    <div class="control-row"><span class="control-label">Player 2 Dash</span><button class="control-button" data-fighter="red" data-control="dash" type="button"></button></div>
+                  </div>
+                </div>
+                <div class="settings-group">
+                  <h3>Audio</h3>
+                  <div class="control-list">
+                    <div class="toggle-row"><span class="toggle-label">Music</span><button id="musicToggle" class="toggle-button" type="button"></button></div>
+                    <div class="toggle-row"><span class="toggle-label">Sound</span><button id="soundToggle" class="toggle-button" type="button"></button></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          </div>
+        </div>
+  </div>
+
+  <div class="shell">
+    <div class="stage-wrap">
+      <div class="canvas-wrap">
+        <div class="hud">
+          <div class="panel health-panel left">
+            <div class="health-row">
+              <span id="blueHealthText" class="health-label">Light Blue Hero</span>
+            </div>
+            <div class="health-bar">
+              <div id="blueHealth" class="health-fill blue"></div>
+            </div>
+            <div class="dash-bar">
+              <div id="blueDash" class="dash-fill blue"></div>
+            </div>
+            <div class="special-bar">
+              <div id="blueSpecial" class="special-fill"></div>
+            </div>
+            <div class="special-bar special-bar-s2">
+              <div id="blueSpecial2" class="special-fill-s2"></div>
+            </div>
+          </div>
+
+          <div class="hud-center-wrap">
+            <button id="pauseButton" class="pause-btn" title="Pause (Esc)">⏸</button>
+            <div class="round-indicators">
+              <div class="round-pips" id="roundPips"></div>
+              <span class="round-label">Rounds</span>
+            </div>
+          </div>
+
+          <div class="panel health-panel right">
+            <div class="health-row">
+              <span id="redHealthText" class="health-label">Crimson Knight</span>
+            </div>
+            <div class="health-bar">
+              <div id="redHealth" class="health-fill red"></div>
+            </div>
+            <div class="dash-bar">
+              <div id="redDash" class="dash-fill red"></div>
+            </div>
+            <div class="special-bar special-bar-right">
+              <div id="redSpecial" class="special-fill special-fill-red"></div>
+            </div>
+            <div class="special-bar special-bar-right special-bar-s2-right">
+              <div id="redSpecial2" class="special-fill-s2"></div>
+            </div>
+          </div>
+        </div>
+        <div id="status" class="status">Fight!</div>
+
+        <!-- Victory Screen -->
+        <div id="victoryScreen" class="victory-screen hidden">
+          <div class="victory-card">
+            <p class="victory-label">WINNER</p>
+            <div id="victoryIcon" class="victory-icon"></div>
+            <h2 id="victoryName" class="victory-name"></h2>
+            <p id="victoryScore" class="victory-score"></p>
+            <button id="victoryRematch" class="start-button">Rematch</button>
+          </div>
+        </div>
+
+        <!-- Pause Menu -->
+        <div id="pauseMenu" class="pause-menu hidden">
+          <div class="pause-card">
+            <h2 class="pause-title">PAUSED</h2>
+            <div class="pause-options">
+              <div class="pause-row">
+                <span class="pause-label">Music</span>
+                <button id="pauseMusicToggle" class="pause-toggle-btn">On</button>
+              </div>
+              <div class="pause-row">
+                <span class="pause-label">Sound</span>
+                <button id="pauseSoundToggle" class="pause-toggle-btn">On</button>
+              </div>
+              <div class="pause-row">
+                <span class="pause-label">Particles</span>
+                <button id="pauseParticlesToggle" class="pause-toggle-btn">Full</button>
+              </div>
+            </div>
+            <div class="pause-actions">
+              <button id="pauseResume" class="pause-action-btn resume-btn">? Resume</button>
+              <button id="pauseMainMenu" class="pause-action-btn menu-btn">� Main Menu</button>
+            </div>
+          </div>
+        </div>
+        <canvas id="game" width="1440" height="720"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="game-config.js"></script>
+  <script src="character-designs.js"></script>
+  <script src="animation_system.js"></script>
+  <script src="constants.js"></script>
+  <script src="audio.js"></script>
+  <script src="maps.js"></script>
+  <script src="renderer.js"></script>
+  <script src="map-renderer.js"></script>
+  <script src="fighters.js"></script>
+  <script src="input.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

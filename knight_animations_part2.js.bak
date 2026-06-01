@@ -1,0 +1,10 @@
+Object.assign(KNIGHT_ANIMATIONS, {
+  comboFinisher: {
+    duration: 32,
+    priority: 3,
+    cancellable: false,
+    poses: [ /* trimmed in backup */ ]
+  },
+  forwardRun: { /* trimmed */ },
+  backwardRetreat: { /* trimmed */ },
+});
